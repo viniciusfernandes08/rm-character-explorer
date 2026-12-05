@@ -1,6 +1,6 @@
 const baseUrl = process.env.BASE_URL
 
-type QueryParams = Record<string, string | number | boolean>
+type QueryParams = Record<string, string | number | boolean | undefined>
 
 export const httpRequest = {
   async get<T>(path: string, queryParams?: QueryParams, revalidate = 60): Promise<T> {
