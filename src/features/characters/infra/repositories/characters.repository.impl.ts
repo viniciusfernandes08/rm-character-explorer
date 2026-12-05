@@ -1,11 +1,14 @@
 import { httpRequest } from "@/shared/lib/httpRequest";
 import { CharactersRepository } from "@/features/characters/domain/repositories/characters.repository";
 import { CharactersResponseDTO } from "../dtos/CharactersResponseDTO";
+import { CharactersEntity } from "@/features/characters/domain/entities/characters.entity";
+import { getAllMapper } from "../mappers/get-all.mapper";
 
 type QueryParams = Record<string, string | number | boolean>
 
 export class CharactersRepositoryImpl implements CharactersRepository {
-  async getAll(queryParams?: QueryParams): Promise<CharactersResponseDTO> {
-    return httpRequest.get<CharactersResponseDTO>('character', queryParams)
+  async getAll(queryParams?: QueryParams): Promise<CharactersEntity> {
+    const response = await httpRequest.get<CharactersResponseDTO>('character', queryParams);
+    return getAllMapper.toDomain(response);
   }
 }

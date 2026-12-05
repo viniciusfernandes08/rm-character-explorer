@@ -20,4 +20,6 @@ const config: Config = {
   ],
 };
 
-export default createJestConfig(config);
+export default createJestConfig(
+  config as Parameters<typeof createJestConfig>[0],
+);

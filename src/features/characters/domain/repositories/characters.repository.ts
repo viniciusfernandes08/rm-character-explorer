@@ -1,7 +1,7 @@
-import { CharactersResponseDTO } from "@/features/characters/infra/dtos/CharactersResponseDTO";
+import { CharactersEntity } from "@/features/characters/domain/entities/characters.entity";
 
 type QueryParams = Record<string, string | number | boolean>
 
 export interface CharactersRepository {
-  getAll(queryParams?: QueryParams): Promise<CharactersResponseDTO>
+  getAll(queryParams?: QueryParams): Promise<CharactersEntity>
 }

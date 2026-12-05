@@ -1,9 +1,9 @@
 import { FC } from "react"
 import Image from "next/image"
-import { Character } from "@/features/characters/domain/entities/character"
+import { CharacterEntity } from "@/features/characters/domain/entities/character.entity"
 
 type Props = {
-  character: Character
+  character: CharacterEntity
 }
 
 const CharacterCard: FC<Props> = ({ character }) => {
