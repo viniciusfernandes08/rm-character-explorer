@@ -1,6 +1,6 @@
 import { httpRequest } from "@/shared/lib/httpRequest";
 import { CharactersRepository } from "@/features/characters/domain/repositories/characters.repository";
-import { CharactersResponseDTO } from "../dtos/CharactersResponseDTO";
+import { CharactersResponseDTO } from "../dtos/characters.response.dto";
 import { CharactersEntity } from "@/features/characters/domain/entities/characters.entity";
 import { getAllMapper } from "../mappers/get-all.mapper";
 

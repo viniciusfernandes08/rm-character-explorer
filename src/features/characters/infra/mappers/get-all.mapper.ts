@@ -1,4 +1,4 @@
-import { CharactersResponseDTO } from "@/features/characters/infra/dtos/CharactersResponseDTO"
+import { CharactersResponseDTO } from "@/features/characters/infra/dtos/characters.response.dto"
 import { CharactersEntity } from "@/features/characters/domain/entities/characters.entity"
 
 export const getAllMapper = {

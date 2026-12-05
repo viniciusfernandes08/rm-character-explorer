@@ -1,4 +1,4 @@
-import { CharacterLocationDTO } from "./CharacterLocationDTO"
+import { CharacterLocationDTO } from "./character-location.dto"
 
 export interface CharacterDTO {
   id: number

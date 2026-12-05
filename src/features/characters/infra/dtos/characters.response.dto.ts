@@ -1,5 +1,5 @@
-import { CharacterDTO } from "./CharacterDTO"
-import { InfoDTO } from "./InfoDTO"
+import { CharacterDTO } from "./character.dto"
+import { InfoDTO } from "./info.dto"
 
 export interface CharactersResponseDTO {
   info: InfoDTO
