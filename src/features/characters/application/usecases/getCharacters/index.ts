@@ -2,7 +2,7 @@ import { CharactersRepository } from "@/features/characters/domain/repositories/
 
 type QueryParams = Record<string, string | number | boolean >
 
-export async function getCharacters(
+export async function getCharactersUseCase(
   repository: CharactersRepository,
   queryParams?: QueryParams
 ) {

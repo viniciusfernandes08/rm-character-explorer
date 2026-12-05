@@ -1,7 +1,7 @@
 import { PaginationControls } from "@/shared"
 import { CharacterCard } from "../CharacterCard"
 import { charactersRepositoryImpl } from "@/features/characters/infra/repositories/characters.repository.impl"
-import { getCharacters } from "@/features/characters/application/usecases/getCharacters"
+import { getCharactersUseCase } from "@/features/characters/application/usecases/getCharacters"
 import { Filters } from "../Filters"
 import { FC } from "react"
 
@@ -15,7 +15,7 @@ type Props = {
 const repository = charactersRepositoryImpl
 
 const CharactersList: FC<Props> = async ({ page, status, gender, species }) => {  
-  const characters = await getCharacters(repository, { 
+  const characters = await getCharactersUseCase(repository, { 
     page,
     status,
     gender,

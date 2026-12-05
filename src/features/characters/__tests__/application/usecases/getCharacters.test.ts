@@ -1,4 +1,4 @@
-import { getCharacters } from '@/features/characters/application'
+import { getCharactersUseCase } from '@/features/characters/application'
 import { CharactersRepository } from "@/features/characters/domain/repositories/characters.repository";
 
 describe('getCharacters', () => {
@@ -22,7 +22,7 @@ describe('getCharacters', () => {
       getAll: jest.fn().mockResolvedValue(mockResponse)
     }
 
-    const result = await getCharacters(repository)
+    const result = await getCharactersUseCase(repository)
 
     expect(repository.getAll).toHaveBeenCalledTimes(1)
     expect(result).toEqual(mockResponse)
@@ -46,7 +46,7 @@ describe('getCharacters', () => {
       status: 'alive'
     }
 
-    await getCharacters(repository, filters)
+    await getCharactersUseCase(repository, filters)
 
     expect(repository.getAll).toHaveBeenCalledWith(filters)
   })
@@ -56,6 +56,6 @@ describe('getCharacters', () => {
       getAll: jest.fn().mockRejectedValue(new Error('Erro ao buscar personagens'))
     }
 
-    await expect(getCharacters(repository)).rejects.toThrow('Erro ao buscar personagens')
+    await expect(getCharactersUseCase(repository)).rejects.toThrow('Erro ao buscar personagens')
   })
 })
