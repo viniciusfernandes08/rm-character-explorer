@@ -136,11 +136,13 @@ AbortController
 
 ## 🧪 Testes
 
-O projeto possui testes unitários cobrindo as principais camadas da arquitetura.
+O projeto possui testes unitários cobrindo todas as camadas da arquitetura.
 
 ### Cobertura
 
 * ✅ use cases (`application`)
+* ✅ mappers (`infra`)
+* ✅ repositories (`infra`)
 * ✅ hooks
 * ✅ componentes
 * ✅ camada compartilhada (`httpRequest`)
