@@ -1,6 +1,6 @@
 import { PaginationControls } from "@/shared"
 import { CharacterCard } from "../CharacterCard"
-import { CharactersRepositoryImpl } from "@/features/characters/infra/repositories/characters.repository.impl"
+import { charactersRepositoryImpl } from "@/features/characters/infra/repositories/characters.repository.impl"
 import { getCharacters } from "@/features/characters/application/usecases/getCharacters"
 import { Filters } from "../Filters"
 import { FC } from "react"
@@ -12,7 +12,7 @@ type Props = {
   species: string
 }
 
-const repository = new CharactersRepositoryImpl()
+const repository = charactersRepositoryImpl
 
 const CharactersList: FC<Props> = async ({ page, status, gender, species }) => {  
   const characters = await getCharacters(repository, { 

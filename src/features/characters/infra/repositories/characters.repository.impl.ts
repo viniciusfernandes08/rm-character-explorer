@@ -12,3 +12,5 @@ export class CharactersRepositoryImpl implements CharactersRepository {
     return getAllMapper.toDomain(response);
   }
 }
+
+export const charactersRepositoryImpl = new CharactersRepositoryImpl();
