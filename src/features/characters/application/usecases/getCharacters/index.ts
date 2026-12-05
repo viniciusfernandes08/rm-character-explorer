@@ -1,9 +1,9 @@
-import { ICharactersRepository } from "@/features/characters/domain/interfaces/ICharactersRepository"
+import { CharactersRepository } from "@/features/characters/domain/repositories/characters.repository"
 
 type QueryParams = Record<string, string | number | boolean >
 
 export async function getCharacters(
-  repository: ICharactersRepository,
+  repository: CharactersRepository,
   queryParams?: QueryParams
 ) {
   return repository.getAll(queryParams)

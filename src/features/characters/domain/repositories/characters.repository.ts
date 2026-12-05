@@ -2,6 +2,6 @@ import { CharactersResponseDTO } from "@/features/characters/infra/dtos/Characte
 
 type QueryParams = Record<string, string | number | boolean>
 
-export interface ICharactersRepository {
+export interface CharactersRepository {
   getAll(queryParams?: QueryParams): Promise<CharactersResponseDTO>
 }

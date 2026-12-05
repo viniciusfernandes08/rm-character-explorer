@@ -1,5 +1,5 @@
 import { getCharacters } from '@/features/characters/application'
-import { ICharactersRepository } from "../../../domain/interfaces/ICharactersRepository"
+import { CharactersRepository } from "@/features/characters/domain/repositories/characters.repository";
 
 describe('getCharacters', () => {
   it('deve retornar a lista de personagens', async () => {
@@ -18,7 +18,7 @@ describe('getCharacters', () => {
       ]
     }
 
-    const repository: ICharactersRepository = {
+    const repository: CharactersRepository = {
       getAll: jest.fn().mockResolvedValue(mockResponse)
     }
 
@@ -37,7 +37,7 @@ describe('getCharacters', () => {
       results: []
     }
 
-    const repository: ICharactersRepository = {
+    const repository: CharactersRepository = {
       getAll: jest.fn().mockResolvedValue(mockResponse)
     }
 
@@ -52,7 +52,7 @@ describe('getCharacters', () => {
   })
 
   it('deve propagar o erro do repository', async () => {
-    const repository: ICharactersRepository = {
+    const repository: CharactersRepository = {
       getAll: jest.fn().mockRejectedValue(new Error('Erro ao buscar personagens'))
     }
 

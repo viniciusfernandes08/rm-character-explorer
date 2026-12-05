@@ -67,8 +67,8 @@ A comunicação com a API foi abstraída em repositórios para desacoplamento da
 Exemplo:
 
 ```ts
+CharactersRepositoryImpl
 CharactersRepository
-ICharactersRepository
 ```
 
 ---
